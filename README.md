@@ -1,12 +1,7 @@
-<h1 align="center">Projects & Resources</h1>
+<h1 align="center">My Projects & Contributions</h1>
 
 <p align="center">
-  Software · Browser extensions · Developer tools<br>
-  Open-source contributions · Curated collections
-</p>
-
-<p align="center">
-  <a href="https://t.me/f_contact_bot">Contact via Telegram</a>
+  <a href="https://t.me/f_contact_bot"><img alt="Contact via Telegram" src="https://img.shields.io/badge/Contact%20via%20Telegram-229ED9?style=for-the-badge&amp;logo=telegram&amp;logoColor=white"></a>
 </p>
 
 <p align="center">
@@ -43,13 +38,13 @@
 
 ### Desktop Applications
 
-| Project | Description |
-| :--- | :--- |
-| **[OpenSill](https://github.com/lgg/opensill)** | Context-aware desktop toolbar with multi-monitor support, contextual actions, widgets, and an extensible architecture. In development. |
-| **[Leaf](https://github.com/lgg/leaf)** | Distraction-free Markdown editor for desktop, web, and mobile, with native Tauri integration, multiple documents, themes, autosave, and session recovery. [Open online editor](https://lgg.github.io/leaf/editor.html) · [Upstream](https://github.com/uncle-jasper/leaf). |
-| **[DesktopZones](https://github.com/lgg/DesktopZones/tree/develop/macos-fences)** | Native macOS desktop organization with glass zones, multi-monitor layouts, layout profiles, and experimental desktop icon management and hiding. In development. [Upstream](https://github.com/wrj525315338-source/DesktopZones). |
-| **[Music Desktop Widget](https://github.com/lgg/music-desktop-widget)** | Customizable music widget for Windows, macOS, and Linux, with album artwork, flexible layouts, and playback controls. |
-| **[VPN Client Widget](https://github.com/lgg/v2rayn-widget)** | Portable Windows dashboard for v2rayN and Happ, with connection diagnostics and client-specific controls. |
+| Project | Platforms | Description |
+| :--- | :--- | :--- |
+| **[OpenSill](https://github.com/lgg/opensill)** | Windows (in development); macOS, Linux (planned) | Context-aware desktop toolbar with multi-monitor support, contextual actions, widgets, and an extensible architecture. In development. |
+| **[Leaf](https://github.com/lgg/leaf)** | Windows (preview), Web, iOS / Android (PWA) | Distraction-free Markdown editor with native Tauri integration, multiple documents, themes, autosave, and session recovery. [Open online editor](https://lgg.github.io/leaf/editor.html) · [Upstream](https://github.com/uncle-jasper/leaf). |
+| **[DesktopZones](https://github.com/lgg/DesktopZones/tree/develop/macos-fences)** | macOS | Native desktop organization with glass zones, multi-monitor layouts, layout profiles, and experimental desktop icon management and hiding. In development. [Upstream](https://github.com/wrj525315338-source/DesktopZones). |
+| **[Music Desktop Widget](https://github.com/lgg/music-desktop-widget)** | Windows; Linux, macOS (planned) | Customizable music widget with album artwork, flexible layouts, and playback controls. |
+| **[VPN Client Widget](https://github.com/lgg/v2rayn-widget)** | Windows | Portable dashboard for v2rayN and Happ, with connection diagnostics and client-specific controls. |
 
 ### Browser Extensions
 
@@ -89,13 +84,11 @@
 
 ## Forks & Recommendations
 
-Modified forks and recommended external projects not listed in the sections above.
-
 ### My Modified Forks
 
 | Project | My improvements | Links |
 | :--- | :--- | :--- |
-| **Chronotif** | Notification panel UX, optional tap-to-dismiss, header alignment, and swipe dismissal of inactive media players. | [Fork](https://github.com/lgg/chronotif) · [Upstream](https://github.com/nagarete/chronotif) |
+| **Chronotif** | Privacy-first fork with telemetry and automatic update installation disabled by default, extended clock and date customization, notification panel UX improvements, optional tap-to-dismiss, header alignment, and swipe dismissal of inactive media players. | [Fork](https://github.com/lgg/chronotif) · [Upstream](https://github.com/nagarete/chronotif) |
 
 ### Recommended Projects
 
