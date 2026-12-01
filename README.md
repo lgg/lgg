@@ -10,9 +10,8 @@
   <a href="#apps--widgets">Apps & Widgets</a> ·
   <a href="#developer-tools">Developer Tools</a><br>
   <a href="#flow-launcher-plugins">Flow Launcher Plugins</a> ·
-  <a href="#tools--references">Tools & References</a> ·
-  <a href="#forks--recommendations">Forks & Recommendations</a> ·
-  <a href="#gists--articles">Gists</a>
+  <a href="#gists--articles">Gists & Articles</a> ·
+  <a href="#forks--recommendations">Forks & Recommendations</a>
 </p>
 
 ---
@@ -76,11 +75,13 @@
 | **[Plugin Runner Reborn](https://github.com/lgg/Flow.Launcher.Plugin.Runner.Reborn/tree/reborn-v3)** | Independently developed continuation of Runner for Flow Launcher, with advanced command shortcuts, argument handling, elevated execution, and multi-monitor application placement. In development. [Upstream](https://github.com/jjw24/Wox.Plugin.Runner). |
 | **[AnyVideo Downloader](https://github.com/lgg/AnyVideo-Downloader-Flow-Plugin)** | Video downloader powered by yt-dlp, with customizable command-line arguments and Unicode filename support. [Upstream](https://github.com/z1nc0r3/AnyVideo-Downloader-Flow-Plugin). |
 
-## Tools & References
+## Gists & Articles
 
-| Project | Description |
+| Resource | Description |
 | :--- | :--- |
 | **[Thunderobot ML703 Driver Guide](https://github.com/lgg/thunderobot-ML703-driver)** | Driver installation guide and English/Russian UI localization for the Thunderobot ML703 mouse. |
+| **[KeePass File Format Explained](https://gist.github.com/lgg/e6ccc6e212d18dd2ecd8a8c116fb1e45)** | Archived technical article explaining legacy KDB/KDBX file structures; original source credited in the Gist. |
+| **[Telegram Media Downloader](https://gist.github.com/lgg/3f0dc041b931222eedfae28e5cdff0fd)** | Legacy Python/Telethon snippet for downloading media from Telegram chats and channels. |
 
 ## Forks & Recommendations
 
@@ -100,10 +101,3 @@
 | **AltKeeper** | Self-hostable alternative to AltServer for installing and renewing sideloaded iPhone apps over Wi-Fi. | [Fork](https://github.com/lgg/altkeeper) · [Upstream](https://github.com/BartolomeoRusso9/altkeeper) |
 | **Flow Launcher Liquid Glass** | Flow Launcher plugin that adds a translucent liquid-glass effect with configurable refraction, blur, and highlights. | [Fork](https://github.com/lgg/Flow.Launcher.Plugin.LiquidGlass) · [Upstream](https://github.com/NblScript/Flow.Launcher.Plugin.LiquidGlass) |
 | **Flow Launcher Clipboard+** | Clipboard manager for Flow Launcher with searchable history, previews, and support for text, images, files, and Windows Clipboard History. | [Fork](https://github.com/lgg/Flow.Launcher.Plugin.ClipboardPlus) · [Upstream](https://github.com/Jack251970/Flow.Launcher.Plugin.ClipboardPlus) |
-
-## Gists & Articles
-
-| Resource | Description |
-| :--- | :--- |
-| **[KeePass File Format Explained](https://gist.github.com/lgg/e6ccc6e212d18dd2ecd8a8c116fb1e45)** | Archived technical article explaining legacy KDB/KDBX file structures; original source credited in the Gist. |
-| **[Telegram Media Downloader](https://gist.github.com/lgg/3f0dc041b931222eedfae28e5cdff0fd)** | Legacy Python/Telethon snippet for downloading media from Telegram chats and channels. |
