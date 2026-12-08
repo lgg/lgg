@@ -82,23 +82,27 @@
 
 <table width="100%">
   <tr>
-    <td width="25%" align="center" valign="top"></td>
-    <td colspan="2" width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
+      <p><br><a href="https://github.com/lgg/homerun"><img src="https://raw.githubusercontent.com/lgg/homerun/master/apps/desktop/public/icon.png" alt="HomeRun icon" width="88" height="88"></a></p>
+      <p><strong><a href="https://github.com/lgg/homerun">HomeRun</a></strong><br><sub><a href="https://github.com/aGallea/homerun">Upstream</a></sub></p>
+      <p>Cross-platform manager for self-hosted GitHub Actions runners, with extensive improvements to runner lifecycle, crash recovery, desktop stability, and multi-monitor UX.</p>
+      <br>
+    </td>
+    <td width="50%" align="center" valign="top">
       <p><br><a href="https://github.com/lgg/leaf"><img src="https://raw.githubusercontent.com/lgg/leaf/main/leaf-icon-192.png" alt="Leaf icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/leaf">Leaf</a></strong> | <a href="https://lgg.github.io/leaf/editor.html">Web Editor</a><br><sub>Windows, Web, iOS / Android (PWA)</sub></p>
+      <p><strong><a href="https://github.com/lgg/leaf">Leaf</a></strong><br><sub>Windows, Web, iOS / Android (PWA)</sub><br><sub><a href="https://lgg.github.io/leaf/editor.html">Web Editor</a></sub></p>
       <p>Distraction-free Markdown editor with native Tauri integration, multiple documents, themes, autosave, and session recovery.</p>
       <br>
     </td>
-    <td width="25%" align="center" valign="top"></td>
   </tr>
   <tr>
-    <td colspan="2" width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <p><br><a href="https://github.com/lgg/opensill"><img src="https://raw.githubusercontent.com/lgg/opensill/master/docs/assets/logo.svg" alt="OpenSill icon" width="88" height="88"></a></p>
       <p><strong><a href="https://github.com/lgg/opensill">OpenSill</a></strong><br><sub>Windows</sub></p>
       <p>Context-aware desktop toolbar with multi-monitor support, contextual actions, widgets, and an extensible architecture.</p>
       <br>
     </td>
-    <td colspan="2" width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <p><br><a href="https://github.com/lgg/DesktopZones/tree/develop/macos-fences"><img src="https://raw.githubusercontent.com/lgg/DesktopZones/main/Resources/AppIcon.svg" alt="DesktopZones icon" width="88" height="88"></a></p>
       <p><strong><a href="https://github.com/lgg/DesktopZones/tree/develop/macos-fences">DesktopZones</a></strong><br><sub>macOS</sub></p>
       <p>Native desktop organization with glass zones, multi-monitor layouts, layout profiles, and experimental desktop icon management and hiding. In development.</p>
@@ -106,13 +110,13 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <p><br><a href="https://github.com/lgg/music-desktop-widget"><img src="https://raw.githubusercontent.com/lgg/music-desktop-widget/master/src-tauri/icons/Square150x150Logo.png" alt="Music Desktop Widget icon" width="88" height="88"></a></p>
       <p><strong><a href="https://github.com/lgg/music-desktop-widget">Music Desktop Widget</a></strong><br><sub>Windows</sub></p>
       <p>Customizable music widget with album artwork, flexible layouts, and playback controls.</p>
       <br>
     </td>
-    <td colspan="2" width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <p><br><a href="https://github.com/lgg/v2rayn-widget"><img src="https://raw.githubusercontent.com/lgg/v2rayn-widget/main/src/tauri/icons/icon.png" alt="VPN Client Widget icon" width="88" height="88"></a></p>
       <p><strong><a href="https://github.com/lgg/v2rayn-widget">VPN Client Widget</a></strong><br><sub>Windows</sub></p>
       <p>Portable dashboard for v2rayN and Happ, with connection diagnostics and client-specific controls.</p>
@@ -188,29 +192,15 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center" valign="top">
-      <p><br><a href="https://github.com/lgg/homerun"><img src="https://raw.githubusercontent.com/lgg/homerun/master/apps/desktop/public/icon.png" alt="HomeRun icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/homerun">HomeRun</a></strong><br><sub><a href="https://github.com/aGallea/homerun">Upstream</a></sub></p>
-      <p>Cross-platform manager for self-hosted GitHub Actions runners, with extensive improvements to runner lifecycle, crash recovery, desktop stability, and multi-monitor UX.</p>
-      <br>
-    </td>
-    <td width="50%" align="center" valign="top">
       <p><br><a href="https://github.com/lgg/antigravity-for-opencode"><img src="assets/profile-icons/antigravity.svg" alt="Antigravity for OpenCode icon" width="88" height="88"></a></p>
       <p><strong><a href="https://github.com/lgg/antigravity-for-opencode">Antigravity for OpenCode</a></strong><br><sub><a href="https://github.com/chigarow/antigravity-for-opencode">Upstream</a></sub></p>
       <p>Antigravity CLI integration for OpenCode with secure Gemini task delegation, command integration, and OpenCode 2 compatibility.</p>
       <br>
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center" valign="top">
       <p><br><a href="https://github.com/lgg/github-projects-issue-sync"><img src="https://raw.githubusercontent.com/lgg/github-projects-issue-sync/master/docs/assets/logo.svg" alt="GitHub Projects Issue Sync icon" width="88" height="88"></a></p>
       <p><strong><a href="https://github.com/lgg/github-projects-issue-sync">GitHub Projects Issue Sync</a></strong></p>
       <p>PowerShell tool for synchronizing issues from public and private repositories into a single GitHub Project, with automatic visibility classification and duplicate prevention.</p>
-      <br>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <p><br><a href="https://github.com/lgg/vim-cheat-sheet"><img src="https://raw.githubusercontent.com/lgg/vim-cheat-sheet/master/docs/assets/logo.svg" alt="Vim Cheat Sheet icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/vim-cheat-sheet">Vim Cheat Sheet</a></strong></p>
-      <p>Bilingual Vim reference guide with practical examples and explanations for beginners.</p>
       <br>
     </td>
   </tr>
@@ -253,23 +243,27 @@
 
 <table width="100%">
   <tr>
-    <td width="25%" align="center" valign="top"></td>
-    <td colspan="2" width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
+      <p><br><a href="https://github.com/lgg/vim-cheat-sheet"><img src="https://raw.githubusercontent.com/lgg/vim-cheat-sheet/master/docs/assets/logo.svg" alt="Vim Cheat Sheet icon" width="88" height="88"></a></p>
+      <p><strong><a href="https://github.com/lgg/vim-cheat-sheet">Vim Cheat Sheet</a></strong></p>
+      <p>Bilingual Vim reference guide with practical examples and explanations for beginners.</p>
+      <br>
+    </td>
+    <td width="50%" align="center" valign="top">
       <p><br><a href="https://github.com/lgg/thunderobot-ML703-driver"><img src="assets/profile-icons/mouse.svg" alt="Thunderobot ML703 Driver Guide icon" width="88" height="88"></a></p>
       <p><strong><a href="https://github.com/lgg/thunderobot-ML703-driver">Thunderobot ML703 Driver Guide</a></strong></p>
       <p>Driver installation guide and English/Russian UI localization for the Thunderobot ML703 mouse.</p>
       <br>
     </td>
-    <td width="25%" align="center" valign="top"></td>
   </tr>
   <tr>
-    <td colspan="2" width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <p><br><a href="https://gist.github.com/lgg/e6ccc6e212d18dd2ecd8a8c116fb1e45"><img src="assets/profile-icons/keepass-format.svg" alt="KeePass File Format Explained icon" width="88" height="88"></a></p>
       <p><strong><a href="https://gist.github.com/lgg/e6ccc6e212d18dd2ecd8a8c116fb1e45">KeePass File Format Explained</a></strong></p>
       <p>Archived technical article explaining legacy KDB/KDBX file structures; original source credited in the Gist.</p>
       <br>
     </td>
-    <td colspan="2" width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <p><br><a href="https://gist.github.com/lgg/3f0dc041b931222eedfae28e5cdff0fd"><img src="assets/profile-icons/telegram-media.svg" alt="Telegram Media Downloader icon" width="88" height="88"></a></p>
       <p><strong><a href="https://gist.github.com/lgg/3f0dc041b931222eedfae28e5cdff0fd">Telegram Media Downloader</a></strong></p>
       <p>Legacy Python/Telethon snippet for downloading media from Telegram chats and channels.</p>
