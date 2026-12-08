@@ -131,31 +131,31 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/days-of-your-life"><img src="https://raw.githubusercontent.com/lgg/days-of-your-life/master/assets/icon.svg" alt="Days of Your Life icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/days-of-your-life">Days of Your Life</a></strong> | <a href="https://lgg.github.io/days-of-your-life/">Open</a></p>
+      <p><strong><a href="https://github.com/lgg/days-of-your-life">Days of Your Life</a></strong><br><sub><a href="https://lgg.github.io/days-of-your-life/">Open</a></sub></p>
       <p>Minimalist life calendar with daily visualization, personal statistics, customizable themes, and export options.</p>
     </td>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/toolbox"><img src="https://raw.githubusercontent.com/lgg/toolbox/master/assets/icon.svg" alt="Toolbox icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/toolbox">Toolbox</a></strong> | <a href="https://lgg.github.io/toolbox/">Open</a></p>
+      <p><strong><a href="https://github.com/lgg/toolbox">Toolbox</a></strong><br><sub><a href="https://lgg.github.io/toolbox/">Open</a></sub></p>
       <p>Privacy-first collection of browser utilities for navigation, networking, NFC, display diagnostics, file checksums, data conversion, and QR codes.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/plain-text-to-bookmarks"><img src="https://raw.githubusercontent.com/lgg/plain-text-to-bookmarks/master/docs/icon.svg" alt="Plain Text to Bookmarks icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/plain-text-to-bookmarks">Plain Text to Bookmarks</a></strong> | <a href="https://lgg.github.io/plain-text-to-bookmarks/">Open</a></p>
+      <p><strong><a href="https://github.com/lgg/plain-text-to-bookmarks">Plain Text to Bookmarks</a></strong><br><sub><a href="https://lgg.github.io/plain-text-to-bookmarks/">Open</a></sub></p>
       <p>Privacy-friendly bookmark converter for TXT, HTML, CSV, and JSON, with folder preservation, deduplication, and filtering.</p>
     </td>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/accelerometer-mobile-race-game"><img src="https://raw.githubusercontent.com/lgg/accelerometer-mobile-race-game/master/assets/icon.svg" alt="Motion Race icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/accelerometer-mobile-race-game">Motion Race</a></strong> | <a href="https://lgg.github.io/accelerometer-mobile-race-game/">Play</a></p>
+      <p><strong><a href="https://github.com/lgg/accelerometer-mobile-race-game">Motion Race</a></strong><br><sub><a href="https://lgg.github.io/accelerometer-mobile-race-game/">Play</a></sub></p>
       <p>Browser-based multiplayer party game that turns smartphones into motion controllers. Race against friends or bots, without installing anything.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/shashki-game"><img src="https://raw.githubusercontent.com/lgg/shashki-game/master/icon-192.png" alt="SHASHKI icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/shashki-game">SHASHKI</a></strong> | <a href="https://lgg.github.io/shashki-game/">Play</a></p>
+      <p><strong><a href="https://github.com/lgg/shashki-game">SHASHKI</a></strong><br><sub><a href="https://lgg.github.io/shashki-game/">Play</a></sub></p>
       <p>Mobile arcade racing game with 2.5D graphics, drifting, traffic overtaking, car customization, and offline PWA support.</p>
     </td>
     <td width="50%" align="center" valign="top"></td>
@@ -168,12 +168,12 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/homerun"><img src="https://raw.githubusercontent.com/lgg/homerun/master/apps/desktop/public/icon.png" alt="HomeRun icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/homerun">HomeRun</a></strong> | <a href="https://github.com/aGallea/homerun">Upstream</a></p>
+      <p><strong><a href="https://github.com/lgg/homerun">HomeRun</a></strong><br><sub><a href="https://github.com/aGallea/homerun">Upstream</a></sub></p>
       <p>Cross-platform manager for self-hosted GitHub Actions runners, with extensive improvements to runner lifecycle, crash recovery, desktop stability, and multi-monitor UX.</p>
     </td>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/antigravity-for-opencode"><img src="assets/profile-icons/antigravity.svg" alt="Antigravity for OpenCode icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/antigravity-for-opencode">Antigravity for OpenCode</a></strong> | <a href="https://github.com/chigarow/antigravity-for-opencode">Upstream</a></p>
+      <p><strong><a href="https://github.com/lgg/antigravity-for-opencode">Antigravity for OpenCode</a></strong><br><sub><a href="https://github.com/chigarow/antigravity-for-opencode">Upstream</a></sub></p>
       <p>Antigravity CLI integration for OpenCode with secure Gemini task delegation, command integration, and OpenCode 2 compatibility.</p>
     </td>
   </tr>
@@ -202,19 +202,19 @@
     </td>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/Flow.Launcher.Plugin.Runner.Reborn"><img src="https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.Runner.Reborn/master/Flow.Launcher.Plugin.Runner.Reborn/Images/reborn.svg" alt="Plugin Runner Reborn icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/Flow.Launcher.Plugin.Runner.Reborn">Plugin Runner Reborn</a></strong> | <a href="https://github.com/jjw24/Wox.Plugin.Runner">Upstream</a></p>
+      <p><strong><a href="https://github.com/lgg/Flow.Launcher.Plugin.Runner.Reborn">Plugin Runner Reborn</a></strong><br><sub><a href="https://github.com/jjw24/Wox.Plugin.Runner">Upstream</a></sub></p>
       <p>Independently developed continuation of Runner for Flow Launcher, with advanced command shortcuts, argument handling, elevated execution, and multi-monitor application placement.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/Flow.Launcher.Plugin.WindowManager"><img src="https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.WindowManager/master/src/Flow.Launcher.Plugin.WindowManager/Images/icon.png" alt="Window Manager icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/Flow.Launcher.Plugin.WindowManager">Window Manager</a></strong> | <a href="https://github.com/Jack251970/Flow.Launcher.Plugin.WindowManager">Upstream</a></p>
+      <p><strong><a href="https://github.com/lgg/Flow.Launcher.Plugin.WindowManager">Window Manager</a></strong><br><sub><a href="https://github.com/Jack251970/Flow.Launcher.Plugin.WindowManager">Upstream</a></sub></p>
       <p>Enhanced fork adding on-demand grouped window layouts, multi-monitor positioning, mixed-DPI improvements, and undo support.</p>
     </td>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/AnyVideo-Downloader-Flow-Plugin"><img src="https://raw.githubusercontent.com/lgg/AnyVideo-Downloader-Flow-Plugin/main/Images/app.png" alt="AnyVideo Downloader icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/AnyVideo-Downloader-Flow-Plugin">AnyVideo Downloader</a></strong> | <a href="https://github.com/z1nc0r3/AnyVideo-Downloader-Flow-Plugin">Upstream</a></p>
+      <p><strong><a href="https://github.com/lgg/AnyVideo-Downloader-Flow-Plugin">AnyVideo Downloader</a></strong><br><sub><a href="https://github.com/z1nc0r3/AnyVideo-Downloader-Flow-Plugin">Upstream</a></sub></p>
       <p>Video downloader powered by yt-dlp, with customizable command-line arguments and Unicode filename support.</p>
     </td>
   </tr>
@@ -253,12 +253,12 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/chronotif"><img src="https://raw.githubusercontent.com/lgg/chronotif/main/website/public/favicon.svg" alt="Chronotif icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/chronotif">Chronotif</a></strong> | <a href="https://github.com/nagarete/chronotif">Upstream</a></p>
+      <p><strong><a href="https://github.com/lgg/chronotif">Chronotif</a></strong><br><sub><a href="https://github.com/nagarete/chronotif">Upstream</a></sub></p>
       <p>iOS-inspired Android notification panel and optional lock screen that separates new and previously viewed notifications without clearing them. Privacy-first fork with telemetry and automatic update installation disabled by default.</p>
     </td>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/liquid-glass-music-player/tree/patch-1"><img src="assets/profile-icons/glass-player.svg" alt="Liquid Glass Music Player icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/liquid-glass-music-player/tree/patch-1">Liquid Glass Music Player</a></strong> | <a href="https://github.com/chyinan/liquid-glass-music-player">Upstream</a></p>
+      <p><strong><a href="https://github.com/lgg/liquid-glass-music-player/tree/patch-1">Liquid Glass Music Player</a></strong><br><sub><a href="https://github.com/chyinan/liquid-glass-music-player">Upstream</a></sub></p>
       <p>Web-based music player with album-art-driven glass effects and local media playback; fork fixes the missing dependency required for startup.</p>
     </td>
   </tr>
@@ -294,7 +294,7 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/Jack251970/Flow.Launcher.Plugin.ClipboardPlus"><img src="https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.ClipboardPlus/master/src/Flow.Launcher.Plugin.ClipboardPlus/Images/clipboard.png" alt="Flow Launcher Clipboard+ icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/Jack251970/Flow.Launcher.Plugin.ClipboardPlus">Flow Launcher Clipboard+</a></strong> | <a href="https://github.com/lgg/Flow.Launcher.Plugin.ClipboardPlus">Fork</a></p>
+      <p><strong><a href="https://github.com/Jack251970/Flow.Launcher.Plugin.ClipboardPlus">Flow Launcher Clipboard+</a></strong><br><sub><a href="https://github.com/lgg/Flow.Launcher.Plugin.ClipboardPlus">Fork</a></sub></p>
       <p>Clipboard manager for Flow Launcher with searchable history, previews, and support for text, images, files, and Windows Clipboard History.</p>
     </td>
     <td width="50%" align="center" valign="top"></td>
