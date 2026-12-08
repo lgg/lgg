@@ -94,15 +94,15 @@
 
 | Project | Description & improvements | Links |
 | :--- | :--- | :--- |
-| **Chronotif** | Privacy-first fork with telemetry and automatic update installation disabled by default, extended clock and date customization, notification panel UX improvements, optional tap-to-dismiss, header alignment, and swipe dismissal of inactive media players. | [Fork](https://github.com/lgg/chronotif) · [Upstream](https://github.com/nagarete/chronotif) |
-| **Liquid Glass Music Player** | Web-based music player with album-art-driven glass effects and local media playback; fork fixes the missing dependency required for startup. | [Fork](https://github.com/lgg/liquid-glass-music-player/tree/patch-1) · [Upstream](https://github.com/chyinan/liquid-glass-music-player) |
+| **[Chronotif](https://github.com/lgg/chronotif)** | Privacy-first fork with telemetry and automatic update installation disabled by default, extended clock and date customization, notification panel UX improvements, optional tap-to-dismiss, header alignment, and swipe dismissal of inactive media players. | [Upstream](https://github.com/nagarete/chronotif) |
+| **[Liquid Glass Music Player](https://github.com/lgg/liquid-glass-music-player/tree/patch-1)** | Web-based music player with album-art-driven glass effects and local media playback; fork fixes the missing dependency required for startup. | [Upstream](https://github.com/chyinan/liquid-glass-music-player) |
 
 ### Recommended Projects
 
 | Project | Description | Links |
 | :--- | :--- | :--- |
-| **AirSend** | Windows audio streaming app for HomePod over AirPlay 2, with system audio capture and synchronized speaker playback. | [Fork](https://github.com/lgg/AirSend/tree/fix/speakers-scroll-homepod-pair) · [Upstream](https://github.com/Pabldi08/AirSend) |
-| **CenturyPlay** | Android app for streaming system audio to AirPlay 1 and AirPlay 2 speakers, with multi-room playback and individual volume controls. | [Fork](https://github.com/lgg/centuryplay) · [Upstream](https://github.com/g8row/centuryplay) |
-| **AltKeeper** | Self-hostable alternative to AltServer for installing and renewing sideloaded iPhone apps over Wi-Fi. | [Fork](https://github.com/lgg/altkeeper) · [Upstream](https://github.com/BartolomeoRusso9/altkeeper) |
-| **Flow Launcher Liquid Glass** | Flow Launcher plugin that adds a translucent liquid-glass effect with configurable refraction, blur, and highlights. | [Fork](https://github.com/lgg/Flow.Launcher.Plugin.LiquidGlass) · [Upstream](https://github.com/NblScript/Flow.Launcher.Plugin.LiquidGlass) |
-| **Flow Launcher Clipboard+** | Clipboard manager for Flow Launcher with searchable history, previews, and support for text, images, files, and Windows Clipboard History. | [Fork](https://github.com/lgg/Flow.Launcher.Plugin.ClipboardPlus) · [Upstream](https://github.com/Jack251970/Flow.Launcher.Plugin.ClipboardPlus) |
+| **[AirSend](https://github.com/Pabldi08/AirSend)** | Windows audio streaming app for HomePod over AirPlay 2, with system audio capture and synchronized speaker playback. | [Fork](https://github.com/lgg/AirSend/tree/fix/speakers-scroll-homepod-pair) |
+| **[CenturyPlay](https://github.com/g8row/centuryplay)** | Android app for streaming system audio to AirPlay 1 and AirPlay 2 speakers, with multi-room playback and individual volume controls. | [Fork](https://github.com/lgg/centuryplay) |
+| **[AltKeeper](https://github.com/BartolomeoRusso9/altkeeper)** | Self-hostable alternative to AltServer for installing and renewing sideloaded iPhone apps over Wi-Fi. | [Fork](https://github.com/lgg/altkeeper) |
+| **[Flow Launcher Liquid Glass](https://github.com/NblScript/Flow.Launcher.Plugin.LiquidGlass)** | Flow Launcher plugin that adds a translucent liquid-glass effect with configurable refraction, blur, and highlights. | [Fork](https://github.com/lgg/Flow.Launcher.Plugin.LiquidGlass) |
+| **[Flow Launcher Clipboard+](https://github.com/Jack251970/Flow.Launcher.Plugin.ClipboardPlus)** | Clipboard manager for Flow Launcher with searchable history, previews, and support for text, images, files, and Windows Clipboard History. | [Fork](https://github.com/lgg/Flow.Launcher.Plugin.ClipboardPlus) |
