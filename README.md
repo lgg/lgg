@@ -20,11 +20,13 @@
 
 <table width="100%">
   <tr>
-    <td colspan="2" width="100%" align="center" valign="top">
+    <td width="20%" align="center" valign="top"></td>
+    <td colspan="3" width="60%" align="center" valign="top">
       <p><a href="https://github.com/lgg/roli-revival"><img src="https://raw.githubusercontent.com/lgg/roli-revival/master/assets/revival-mark.svg" alt="ROLI Revival icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/roli-revival">ROLI Revival</a></strong> | <a href="https://github.com/roli-revival-org">Community organization</a></p>
+      <p><strong><a href="https://github.com/lgg/roli-revival">ROLI Revival</a></strong> | <a href="https://github.com/roli-revival-org">Community</a></p>
       <p>Independent community-driven initiative to preserve and revive ROLI NOISE, mobile soundpacks, and the BLOCKS ecosystem.</p>
     </td>
+    <td width="20%" align="center" valign="top"></td>
   </tr>
 </table>
 
@@ -75,24 +77,24 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/opensill"><img src="https://raw.githubusercontent.com/lgg/opensill/master/docs/assets/logo.svg" alt="OpenSill icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/opensill">OpenSill</a></strong><br><sub>Windows (in development); macOS, Linux (planned)</sub></p>
-      <p>Context-aware desktop toolbar with multi-monitor support, contextual actions, widgets, and an extensible architecture. In development.</p>
+      <p><strong><a href="https://github.com/lgg/opensill">OpenSill</a></strong><br><sub>Windows</sub></p>
+      <p>Context-aware desktop toolbar with multi-monitor support, contextual actions, widgets, and an extensible architecture.</p>
     </td>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/leaf"><img src="https://raw.githubusercontent.com/lgg/leaf/main/leaf-icon-192.png" alt="Leaf icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/leaf">Leaf</a></strong> | <a href="https://lgg.github.io/leaf/editor.html">Web Editor</a><br><sub>Windows (preview), Web, iOS / Android (PWA)</sub></p>
-      <p>Distraction-free Markdown editor with native Tauri integration, multiple documents, themes, autosave, and session recovery. <a href="https://github.com/uncle-jasper/leaf">Upstream</a>.</p>
+      <p><strong><a href="https://github.com/lgg/leaf">Leaf</a></strong> | <a href="https://lgg.github.io/leaf/editor.html">Web Editor</a><br><sub>Windows, Web, iOS / Android (PWA)</sub></p>
+      <p>Distraction-free Markdown editor with native Tauri integration, multiple documents, themes, autosave, and session recovery.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/DesktopZones/tree/develop/macos-fences"><img src="https://raw.githubusercontent.com/lgg/DesktopZones/main/Resources/AppIcon.svg" alt="DesktopZones icon" width="88" height="88"></a></p>
       <p><strong><a href="https://github.com/lgg/DesktopZones/tree/develop/macos-fences">DesktopZones</a></strong><br><sub>macOS</sub></p>
-      <p>Native desktop organization with glass zones, multi-monitor layouts, layout profiles, and experimental desktop icon management and hiding. In development. <a href="https://github.com/wrj525315338-source/DesktopZones">Upstream</a>.</p>
+      <p>Native desktop organization with glass zones, multi-monitor layouts, layout profiles, and experimental desktop icon management and hiding. In development.</p>
     </td>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/music-desktop-widget"><img src="https://raw.githubusercontent.com/lgg/music-desktop-widget/master/src-tauri/icons/Square150x150Logo.png" alt="Music Desktop Widget icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/music-desktop-widget">Music Desktop Widget</a></strong><br><sub>Windows; Linux, macOS (planned)</sub></p>
+      <p><strong><a href="https://github.com/lgg/music-desktop-widget">Music Desktop Widget</a></strong><br><sub>Windows</sub></p>
       <p>Customizable music widget with album artwork, flexible layouts, and playback controls.</p>
     </td>
   </tr>
@@ -118,7 +120,7 @@
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/Blacklist"><img src="https://raw.githubusercontent.com/lgg/Blacklist/master/icons/icon.128.png" alt="Blacklist icon" width="88" height="88"></a></p>
       <p><strong><a href="https://github.com/lgg/Blacklist">Blacklist</a></strong></p>
-      <p>Chromium website blocker with dark mode, motivational messages, improved unblocking flow, and Manifest V3 compatibility. <a href="https://github.com/rahulgi/Blacklist">Upstream</a>.</p>
+      <p>Chromium website blocker with dark mode, motivational messages, improved unblocking flow, and Manifest V3 compatibility.</p>
     </td>
   </tr>
 </table>
@@ -166,13 +168,13 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/homerun"><img src="https://raw.githubusercontent.com/lgg/homerun/master/apps/desktop/public/icon.png" alt="HomeRun icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/homerun">HomeRun</a></strong></p>
-      <p>Cross-platform manager for self-hosted GitHub Actions runners, with extensive improvements to runner lifecycle, crash recovery, desktop stability, and multi-monitor UX. <a href="https://github.com/aGallea/homerun">Upstream</a>.</p>
+      <p><strong><a href="https://github.com/lgg/homerun">HomeRun</a></strong> | <a href="https://github.com/aGallea/homerun">Upstream</a></p>
+      <p>Cross-platform manager for self-hosted GitHub Actions runners, with extensive improvements to runner lifecycle, crash recovery, desktop stability, and multi-monitor UX.</p>
     </td>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/antigravity-for-opencode"><img src="assets/profile-icons/antigravity.svg" alt="Antigravity for OpenCode icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/antigravity-for-opencode">Antigravity for OpenCode</a></strong></p>
-      <p>Antigravity CLI integration for OpenCode with secure Gemini task delegation, command integration, and OpenCode 2 compatibility. <a href="https://github.com/chigarow/antigravity-for-opencode">Upstream</a>.</p>
+      <p><strong><a href="https://github.com/lgg/antigravity-for-opencode">Antigravity for OpenCode</a></strong> | <a href="https://github.com/chigarow/antigravity-for-opencode">Upstream</a></p>
+      <p>Antigravity CLI integration for OpenCode with secure Gemini task delegation, command integration, and OpenCode 2 compatibility.</p>
     </td>
   </tr>
   <tr>
@@ -200,20 +202,20 @@
     </td>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/Flow.Launcher.Plugin.Runner.Reborn"><img src="https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.Runner.Reborn/master/Flow.Launcher.Plugin.Runner.Reborn/Images/reborn.svg" alt="Plugin Runner Reborn icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/Flow.Launcher.Plugin.Runner.Reborn">Plugin Runner Reborn</a></strong></p>
-      <p>Independently developed continuation of Runner for Flow Launcher, with advanced command shortcuts, argument handling, elevated execution, and multi-monitor application placement. In development. <a href="https://github.com/jjw24/Wox.Plugin.Runner">Upstream</a>.</p>
+      <p><strong><a href="https://github.com/lgg/Flow.Launcher.Plugin.Runner.Reborn">Plugin Runner Reborn</a></strong> | <a href="https://github.com/jjw24/Wox.Plugin.Runner">Upstream</a></p>
+      <p>Independently developed continuation of Runner for Flow Launcher, with advanced command shortcuts, argument handling, elevated execution, and multi-monitor application placement. In development.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/Flow.Launcher.Plugin.WindowManager"><img src="https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.WindowManager/master/src/Flow.Launcher.Plugin.WindowManager/Images/icon.png" alt="Window Manager icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/Flow.Launcher.Plugin.WindowManager">Window Manager</a></strong></p>
-      <p>Enhanced fork adding on-demand grouped window layouts, multi-monitor positioning, mixed-DPI improvements, and undo support. <a href="https://github.com/Jack251970/Flow.Launcher.Plugin.WindowManager">Upstream</a>.</p>
+      <p><strong><a href="https://github.com/lgg/Flow.Launcher.Plugin.WindowManager">Window Manager</a></strong> | <a href="https://github.com/Jack251970/Flow.Launcher.Plugin.WindowManager">Upstream</a></p>
+      <p>Enhanced fork adding on-demand grouped window layouts, multi-monitor positioning, mixed-DPI improvements, and undo support.</p>
     </td>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/AnyVideo-Downloader-Flow-Plugin"><img src="https://raw.githubusercontent.com/lgg/AnyVideo-Downloader-Flow-Plugin/main/Images/app.png" alt="AnyVideo Downloader icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/AnyVideo-Downloader-Flow-Plugin">AnyVideo Downloader</a></strong></p>
-      <p>Video downloader powered by yt-dlp, with customizable command-line arguments and Unicode filename support. <a href="https://github.com/z1nc0r3/AnyVideo-Downloader-Flow-Plugin">Upstream</a>.</p>
+      <p><strong><a href="https://github.com/lgg/AnyVideo-Downloader-Flow-Plugin">AnyVideo Downloader</a></strong> | <a href="https://github.com/z1nc0r3/AnyVideo-Downloader-Flow-Plugin">Upstream</a></p>
+      <p>Video downloader powered by yt-dlp, with customizable command-line arguments and Unicode filename support.</p>
     </td>
   </tr>
 </table>
@@ -268,24 +270,24 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/Pabldi08/AirSend"><img src="https://raw.githubusercontent.com/lgg/AirSend/main/src-tauri/icons/icon.png" alt="AirSend icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/Pabldi08/AirSend">AirSend</a></strong> | <a href="https://github.com/lgg/AirSend/tree/fix/speakers-scroll-homepod-pair">Fork</a></p>
+      <p><strong><a href="https://github.com/Pabldi08/AirSend">AirSend</a></strong></p>
       <p>Windows audio streaming app for HomePod over AirPlay 2, with system audio capture and synchronized speaker playback.</p>
     </td>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/g8row/centuryplay"><img src="assets/profile-icons/centuryplay.svg" alt="CenturyPlay icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/g8row/centuryplay">CenturyPlay</a></strong> | <a href="https://github.com/lgg/centuryplay">Fork</a></p>
+      <p><strong><a href="https://github.com/g8row/centuryplay">CenturyPlay</a></strong></p>
       <p>Android app for streaming system audio to AirPlay 1 and AirPlay 2 speakers, with multi-room playback and individual volume controls.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/BartolomeoRusso9/altkeeper"><img src="assets/profile-icons/altkeeper.svg" alt="AltKeeper icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/BartolomeoRusso9/altkeeper">AltKeeper</a></strong> | <a href="https://github.com/lgg/altkeeper">Fork</a></p>
+      <p><strong><a href="https://github.com/BartolomeoRusso9/altkeeper">AltKeeper</a></strong></p>
       <p>Self-hostable alternative to AltServer for installing and renewing sideloaded iPhone apps over Wi-Fi.</p>
     </td>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/NblScript/Flow.Launcher.Plugin.LiquidGlass"><img src="https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.LiquidGlass/main/Images/icon.png" alt="Flow Launcher Liquid Glass icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/NblScript/Flow.Launcher.Plugin.LiquidGlass">Flow Launcher Liquid Glass</a></strong> | <a href="https://github.com/lgg/Flow.Launcher.Plugin.LiquidGlass">Fork</a></p>
+      <p><strong><a href="https://github.com/NblScript/Flow.Launcher.Plugin.LiquidGlass">Flow Launcher Liquid Glass</a></strong></p>
       <p>Flow Launcher plugin that adds a translucent liquid-glass effect with configurable refraction, blur, and highlights.</p>
     </td>
   </tr>
