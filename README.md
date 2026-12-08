@@ -22,8 +22,8 @@
   <tr>
     <td colspan="2" width="100%" align="center" valign="top">
       <p><a href="https://github.com/lgg/roli-revival"><img src="https://raw.githubusercontent.com/lgg/roli-revival/master/assets/revival-mark.svg" alt="ROLI Revival icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/roli-revival">ROLI Revival</a></strong></p>
-      <p>Independent community-driven initiative to preserve and revive ROLI NOISE, mobile soundpacks, and the BLOCKS ecosystem. <a href="https://github.com/roli-revival-org">Community organization</a>.</p>
+      <p><strong><a href="https://github.com/lgg/roli-revival">ROLI Revival</a></strong> | <a href="https://github.com/roli-revival-org">Community organization</a></p>
+      <p>Independent community-driven initiative to preserve and revive ROLI NOISE, mobile soundpacks, and the BLOCKS ecosystem.</p>
     </td>
   </tr>
 </table>
@@ -80,8 +80,8 @@
     </td>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/leaf"><img src="https://raw.githubusercontent.com/lgg/leaf/main/leaf-icon-192.png" alt="Leaf icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/leaf">Leaf</a></strong><br><sub>Windows (preview), Web, iOS / Android (PWA)</sub></p>
-      <p>Distraction-free Markdown editor with native Tauri integration, multiple documents, themes, autosave, and session recovery. <a href="https://lgg.github.io/leaf/editor.html">Open online editor</a> · <a href="https://github.com/uncle-jasper/leaf">Upstream</a>.</p>
+      <p><strong><a href="https://github.com/lgg/leaf">Leaf</a></strong> | <a href="https://lgg.github.io/leaf/editor.html">Web Editor</a><br><sub>Windows (preview), Web, iOS / Android (PWA)</sub></p>
+      <p>Distraction-free Markdown editor with native Tauri integration, multiple documents, themes, autosave, and session recovery. <a href="https://github.com/uncle-jasper/leaf">Upstream</a>.</p>
     </td>
   </tr>
   <tr>
@@ -97,11 +97,12 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" width="100%" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/v2rayn-widget"><img src="https://raw.githubusercontent.com/lgg/v2rayn-widget/main/src/tauri/icons/icon.png" alt="VPN Client Widget icon" width="88" height="88"></a></p>
       <p><strong><a href="https://github.com/lgg/v2rayn-widget">VPN Client Widget</a></strong><br><sub>Windows</sub></p>
       <p>Portable dashboard for v2rayN and Happ, with connection diagnostics and client-specific controls.</p>
     </td>
+    <td width="50%" align="center" valign="top"></td>
   </tr>
 </table>
 
@@ -128,33 +129,34 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/days-of-your-life"><img src="https://raw.githubusercontent.com/lgg/days-of-your-life/master/assets/icon.svg" alt="Days of Your Life icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/days-of-your-life">Days of Your Life</a></strong></p>
-      <p>Minimalist life calendar with daily visualization, personal statistics, customizable themes, and export options. <a href="https://lgg.github.io/days-of-your-life/">Open app</a>.</p>
+      <p><strong><a href="https://github.com/lgg/days-of-your-life">Days of Your Life</a></strong> | <a href="https://lgg.github.io/days-of-your-life/">Open</a></p>
+      <p>Minimalist life calendar with daily visualization, personal statistics, customizable themes, and export options.</p>
     </td>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/toolbox"><img src="https://raw.githubusercontent.com/lgg/toolbox/master/assets/icon.svg" alt="Toolbox icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/toolbox">Toolbox</a></strong></p>
-      <p>Privacy-first collection of browser utilities for navigation, networking, NFC, display diagnostics, file checksums, data conversion, and QR codes. <a href="https://lgg.github.io/toolbox/">Open app</a>.</p>
+      <p><strong><a href="https://github.com/lgg/toolbox">Toolbox</a></strong> | <a href="https://lgg.github.io/toolbox/">Open</a></p>
+      <p>Privacy-first collection of browser utilities for navigation, networking, NFC, display diagnostics, file checksums, data conversion, and QR codes.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/plain-text-to-bookmarks"><img src="https://raw.githubusercontent.com/lgg/plain-text-to-bookmarks/master/docs/icon.svg" alt="Plain Text to Bookmarks icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/plain-text-to-bookmarks">Plain Text to Bookmarks</a></strong></p>
-      <p>Privacy-friendly bookmark converter for TXT, HTML, CSV, and JSON, with folder preservation, deduplication, and filtering. <a href="https://lgg.github.io/plain-text-to-bookmarks/">Open app</a>.</p>
+      <p><strong><a href="https://github.com/lgg/plain-text-to-bookmarks">Plain Text to Bookmarks</a></strong> | <a href="https://lgg.github.io/plain-text-to-bookmarks/">Open</a></p>
+      <p>Privacy-friendly bookmark converter for TXT, HTML, CSV, and JSON, with folder preservation, deduplication, and filtering.</p>
     </td>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/accelerometer-mobile-race-game"><img src="https://raw.githubusercontent.com/lgg/accelerometer-mobile-race-game/master/assets/icon.svg" alt="Motion Race icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/accelerometer-mobile-race-game">Motion Race</a></strong></p>
-      <p>Browser-based multiplayer party game that turns smartphones into motion controllers. Race against friends or bots, without installing anything. <a href="https://lgg.github.io/accelerometer-mobile-race-game/">Play now</a>.</p>
+      <p><strong><a href="https://github.com/lgg/accelerometer-mobile-race-game">Motion Race</a></strong> | <a href="https://lgg.github.io/accelerometer-mobile-race-game/">Play</a></p>
+      <p>Browser-based multiplayer party game that turns smartphones into motion controllers. Race against friends or bots, without installing anything.</p>
     </td>
   </tr>
   <tr>
-    <td colspan="2" width="100%" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/shashki-game"><img src="https://raw.githubusercontent.com/lgg/shashki-game/master/icon-192.png" alt="SHASHKI icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/shashki-game">SHASHKI</a></strong></p>
-      <p>Mobile arcade racing game with 2.5D graphics, drifting, traffic overtaking, car customization, and offline PWA support. <a href="https://lgg.github.io/shashki-game/">Play online</a>.</p>
+      <p><strong><a href="https://github.com/lgg/shashki-game">SHASHKI</a></strong> | <a href="https://lgg.github.io/shashki-game/">Play</a></p>
+      <p>Mobile arcade racing game with 2.5D graphics, drifting, traffic overtaking, car customization, and offline PWA support.</p>
     </td>
+    <td width="50%" align="center" valign="top"></td>
   </tr>
 </table>
 
@@ -232,11 +234,12 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" width="100%" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <p><a href="https://gist.github.com/lgg/3f0dc041b931222eedfae28e5cdff0fd"><img src="assets/profile-icons/telegram-media.svg" alt="Telegram Media Downloader icon" width="88" height="88"></a></p>
       <p><strong><a href="https://gist.github.com/lgg/3f0dc041b931222eedfae28e5cdff0fd">Telegram Media Downloader</a></strong></p>
       <p>Legacy Python/Telethon snippet for downloading media from Telegram chats and channels.</p>
     </td>
+    <td width="50%" align="center" valign="top"></td>
   </tr>
 </table>
 
@@ -248,15 +251,13 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/chronotif"><img src="https://raw.githubusercontent.com/lgg/chronotif/main/website/public/favicon.svg" alt="Chronotif icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/chronotif">Chronotif</a></strong></p>
+      <p><strong><a href="https://github.com/lgg/chronotif">Chronotif</a></strong> | <a href="https://github.com/nagarete/chronotif">Upstream</a></p>
       <p>Privacy-first fork with telemetry and automatic update installation disabled by default, extended clock and date customization, notification panel UX improvements, optional tap-to-dismiss, header alignment, and swipe dismissal of inactive media players.</p>
-      <p><a href="https://github.com/nagarete/chronotif">Upstream</a></p>
     </td>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/liquid-glass-music-player/tree/patch-1"><img src="assets/profile-icons/glass-player.svg" alt="Liquid Glass Music Player icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/liquid-glass-music-player/tree/patch-1">Liquid Glass Music Player</a></strong></p>
+      <p><strong><a href="https://github.com/lgg/liquid-glass-music-player/tree/patch-1">Liquid Glass Music Player</a></strong> | <a href="https://github.com/chyinan/liquid-glass-music-player">Upstream</a></p>
       <p>Web-based music player with album-art-driven glass effects and local media playback; fork fixes the missing dependency required for startup.</p>
-      <p><a href="https://github.com/chyinan/liquid-glass-music-player">Upstream</a></p>
     </td>
   </tr>
 </table>
@@ -267,38 +268,34 @@
   <tr>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/Pabldi08/AirSend"><img src="https://raw.githubusercontent.com/lgg/AirSend/main/src-tauri/icons/icon.png" alt="AirSend icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/Pabldi08/AirSend">AirSend</a></strong></p>
+      <p><strong><a href="https://github.com/Pabldi08/AirSend">AirSend</a></strong> | <a href="https://github.com/lgg/AirSend/tree/fix/speakers-scroll-homepod-pair">Fork</a></p>
       <p>Windows audio streaming app for HomePod over AirPlay 2, with system audio capture and synchronized speaker playback.</p>
-      <p><a href="https://github.com/lgg/AirSend/tree/fix/speakers-scroll-homepod-pair">Fork</a></p>
     </td>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/g8row/centuryplay"><img src="assets/profile-icons/centuryplay.svg" alt="CenturyPlay icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/g8row/centuryplay">CenturyPlay</a></strong></p>
+      <p><strong><a href="https://github.com/g8row/centuryplay">CenturyPlay</a></strong> | <a href="https://github.com/lgg/centuryplay">Fork</a></p>
       <p>Android app for streaming system audio to AirPlay 1 and AirPlay 2 speakers, with multi-room playback and individual volume controls.</p>
-      <p><a href="https://github.com/lgg/centuryplay">Fork</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/BartolomeoRusso9/altkeeper"><img src="assets/profile-icons/altkeeper.svg" alt="AltKeeper icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/BartolomeoRusso9/altkeeper">AltKeeper</a></strong></p>
+      <p><strong><a href="https://github.com/BartolomeoRusso9/altkeeper">AltKeeper</a></strong> | <a href="https://github.com/lgg/altkeeper">Fork</a></p>
       <p>Self-hostable alternative to AltServer for installing and renewing sideloaded iPhone apps over Wi-Fi.</p>
-      <p><a href="https://github.com/lgg/altkeeper">Fork</a></p>
     </td>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/NblScript/Flow.Launcher.Plugin.LiquidGlass"><img src="https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.LiquidGlass/main/Images/icon.png" alt="Flow Launcher Liquid Glass icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/NblScript/Flow.Launcher.Plugin.LiquidGlass">Flow Launcher Liquid Glass</a></strong></p>
+      <p><strong><a href="https://github.com/NblScript/Flow.Launcher.Plugin.LiquidGlass">Flow Launcher Liquid Glass</a></strong> | <a href="https://github.com/lgg/Flow.Launcher.Plugin.LiquidGlass">Fork</a></p>
       <p>Flow Launcher plugin that adds a translucent liquid-glass effect with configurable refraction, blur, and highlights.</p>
-      <p><a href="https://github.com/lgg/Flow.Launcher.Plugin.LiquidGlass">Fork</a></p>
     </td>
   </tr>
   <tr>
-    <td colspan="2" width="100%" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/Jack251970/Flow.Launcher.Plugin.ClipboardPlus"><img src="https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.ClipboardPlus/master/src/Flow.Launcher.Plugin.ClipboardPlus/Images/clipboard.png" alt="Flow Launcher Clipboard+ icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/Jack251970/Flow.Launcher.Plugin.ClipboardPlus">Flow Launcher Clipboard+</a></strong></p>
+      <p><strong><a href="https://github.com/Jack251970/Flow.Launcher.Plugin.ClipboardPlus">Flow Launcher Clipboard+</a></strong> | <a href="https://github.com/lgg/Flow.Launcher.Plugin.ClipboardPlus">Fork</a></p>
       <p>Clipboard manager for Flow Launcher with searchable history, previews, and support for text, images, files, and Windows Clipboard History.</p>
-      <p><a href="https://github.com/lgg/Flow.Launcher.Plugin.ClipboardPlus">Fork</a></p>
     </td>
+    <td width="50%" align="center" valign="top"></td>
   </tr>
 </table>
 
