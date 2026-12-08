@@ -254,7 +254,7 @@
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/chronotif"><img src="https://raw.githubusercontent.com/lgg/chronotif/main/website/public/favicon.svg" alt="Chronotif icon" width="88" height="88"></a></p>
       <p><strong><a href="https://github.com/lgg/chronotif">Chronotif</a></strong> | <a href="https://github.com/nagarete/chronotif">Upstream</a></p>
-      <p>Privacy-first fork with telemetry and automatic update installation disabled by default, extended clock and date customization, notification panel UX improvements, optional tap-to-dismiss, header alignment, and swipe dismissal of inactive media players.</p>
+      <p>iOS-inspired Android notification panel and optional lock screen that separates new and previously viewed notifications without clearing them. Privacy-first fork with telemetry and automatic update installation disabled by default.</p>
     </td>
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/liquid-glass-music-player/tree/patch-1"><img src="assets/profile-icons/glass-player.svg" alt="Liquid Glass Music Player icon" width="88" height="88"></a></p>
