@@ -203,7 +203,7 @@
     <td width="50%" align="center" valign="top">
       <p><a href="https://github.com/lgg/Flow.Launcher.Plugin.Runner.Reborn"><img src="https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.Runner.Reborn/master/Flow.Launcher.Plugin.Runner.Reborn/Images/reborn.svg" alt="Plugin Runner Reborn icon" width="88" height="88"></a></p>
       <p><strong><a href="https://github.com/lgg/Flow.Launcher.Plugin.Runner.Reborn">Plugin Runner Reborn</a></strong> | <a href="https://github.com/jjw24/Wox.Plugin.Runner">Upstream</a></p>
-      <p>Independently developed continuation of Runner for Flow Launcher, with advanced command shortcuts, argument handling, elevated execution, and multi-monitor application placement. In development.</p>
+      <p>Independently developed continuation of Runner for Flow Launcher, with advanced command shortcuts, argument handling, elevated execution, and multi-monitor application placement.</p>
     </td>
   </tr>
   <tr>
