@@ -69,7 +69,7 @@
     </td>
     <td width="33%" align="center" valign="top">
       <p><br><a href="https://github.com/lgg/android-power-user-toolkit"><img src="https://raw.githubusercontent.com/lgg/android-power-user-toolkit/master/docs/assets/logo.svg" alt="Android Power User Toolkit icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/android-power-user-toolkit">Android Power User Toolkit</a></strong></p>
+      <p><strong><a href="https://github.com/lgg/android-power-user-toolkit">Android Power User Toolkit</a></strong><br><sub><a href="https://lgg.github.io/android-power-user-toolkit/">Online Catalog</a></sub></p>
       <p>Advanced Android apps, hidden features, fixes, workarounds, and practical guides.</p>
       <br>
     </td>
