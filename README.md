@@ -16,7 +16,7 @@
 
 ---
 
-## Community & Preservation
+<h2 align="center">Community &amp; Preservation</h2>
 
 <table width="100%">
   <tr>
@@ -28,7 +28,7 @@
   </tr>
 </table>
 
-## Curated Collections
+<h2 align="center">Curated Collections</h2>
 
 <table width="100%">
   <tr>
@@ -67,9 +67,9 @@
   </tr>
 </table>
 
-## Apps & Widgets
+<h2 align="center">Apps &amp; Widgets</h2>
 
-### Desktop Applications
+<h3 align="center">Desktop Applications</h3>
 
 <table width="100%">
   <tr>
@@ -106,7 +106,7 @@
   </tr>
 </table>
 
-### Browser Extensions
+<h3 align="center">Browser Extensions</h3>
 
 <table width="100%">
   <tr>
@@ -123,7 +123,7 @@
   </tr>
 </table>
 
-### Web Applications & Games
+<h3 align="center">Web Applications &amp; Games</h3>
 
 <table width="100%">
   <tr>
@@ -160,7 +160,7 @@
   </tr>
 </table>
 
-## Developer Tools
+<h2 align="center">Developer Tools</h2>
 
 <table width="100%">
   <tr>
@@ -189,7 +189,7 @@
   </tr>
 </table>
 
-## Flow Launcher Plugins
+<h2 align="center">Flow Launcher Plugins</h2>
 
 <table width="100%">
   <tr>
@@ -218,7 +218,7 @@
   </tr>
 </table>
 
-## Gists & Articles
+<h2 align="center">Gists &amp; Articles</h2>
 
 <table width="100%">
   <tr>
@@ -243,9 +243,9 @@
   </tr>
 </table>
 
-## Forks & Recommendations
+<h2 align="center">Forks &amp; Recommendations</h2>
 
-### My Modified Forks
+<h3 align="center">My Modified Forks</h3>
 
 <table width="100%">
   <tr>
@@ -262,7 +262,7 @@
   </tr>
 </table>
 
-### Recommended Projects
+<h3 align="center">Recommended Projects</h3>
 
 <table width="100%">
   <tr>
