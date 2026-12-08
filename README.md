@@ -90,7 +90,7 @@
     </td>
     <td width="50%" align="center" valign="top">
       <p><br><a href="https://github.com/lgg/leaf"><img src="https://raw.githubusercontent.com/lgg/leaf/main/leaf-icon-192.png" alt="Leaf icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/leaf">Leaf</a></strong><br><sub><a href="https://lgg.github.io/leaf/editor.html">Web Editor</a></sub><br><sub>Windows, Ubuntu, macOS, Web, iOS / Android (PWA)</sub></p>
+      <p><strong><a href="https://github.com/lgg/leaf">Leaf</a></strong><br><sub><a href="https://lgg.github.io/leaf/editor.html">Web Editor</a></sub><br><sub>Windows, Linux, macOS, Web, iOS / Android (PWA)</sub></p>
       <p>Distraction-free Markdown editor with native Tauri integration, multiple documents, themes, autosave, and session recovery.</p>
       <br>
     </td>
