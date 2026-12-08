@@ -57,8 +57,10 @@
 | Project | Description |
 | :--- | :--- |
 | **[Days of Your Life](https://github.com/lgg/days-of-your-life)** | Minimalist life calendar with daily visualization, personal statistics, customizable themes, and export options. [Open app](https://lgg.github.io/days-of-your-life/). |
+| **[Toolbox](https://github.com/lgg/toolbox)** | Privacy-first collection of browser utilities for navigation, networking, NFC, display diagnostics, file checksums, data conversion, and QR codes. [Open app](https://lgg.github.io/toolbox/). |
 | **[Plain Text to Bookmarks](https://github.com/lgg/plain-text-to-bookmarks)** | Privacy-friendly bookmark converter for TXT, HTML, CSV, and JSON, with folder preservation, deduplication, and filtering. [Open app](https://lgg.github.io/plain-text-to-bookmarks/). |
 | **[Motion Race](https://github.com/lgg/accelerometer-mobile-race-game)** | Browser-based multiplayer party game that turns smartphones into motion controllers. Race against friends or bots, without installing anything. [Play now](https://lgg.github.io/accelerometer-mobile-race-game/). |
+| **[SHASHKI](https://github.com/lgg/shashki-game)** | Mobile arcade racing game with 2.5D graphics, drifting, traffic overtaking, car customization, and offline PWA support. [Play online](https://lgg.github.io/shashki-game/). |
 
 ## Developer Tools
 
@@ -66,13 +68,16 @@
 | :--- | :--- |
 | **[HomeRun](https://github.com/lgg/homerun)** | Cross-platform manager for self-hosted GitHub Actions runners, with extensive improvements to runner lifecycle, crash recovery, desktop stability, and multi-monitor UX. [Upstream](https://github.com/aGallea/homerun). |
 | **[Antigravity for OpenCode](https://github.com/lgg/antigravity-for-opencode)** | Antigravity CLI integration for OpenCode with secure Gemini task delegation, command integration, and OpenCode 2 compatibility. [Upstream](https://github.com/chigarow/antigravity-for-opencode). |
+| **[GitHub Projects Issue Sync](https://github.com/lgg/github-projects-issue-sync)** | PowerShell tool for synchronizing issues from public and private repositories into a single GitHub Project, with automatic visibility classification and duplicate prevention. |
 | **[Vim Cheat Sheet](https://github.com/lgg/vim-cheat-sheet)** | Bilingual Vim reference guide with practical examples and explanations for beginners. |
 
 ## Flow Launcher Plugins
 
 | Project | Description |
 | :--- | :--- |
-| **[Plugin Runner Reborn](https://github.com/lgg/Flow.Launcher.Plugin.Runner.Reborn/tree/reborn-v3)** | Independently developed continuation of Runner for Flow Launcher, with advanced command shortcuts, argument handling, elevated execution, and multi-monitor application placement. In development. [Upstream](https://github.com/jjw24/Wox.Plugin.Runner). |
+| **[GitHub Plugin Manager](https://github.com/lgg/Flow.Launcher.Plugin.GitHubPluginManager)** | Plugin management, installation, updates, backups, settings migration, and portable profiles. Supports GitHub releases, private repositories, forks, and the official Plugin Store. |
+| **[Plugin Runner Reborn](https://github.com/lgg/Flow.Launcher.Plugin.Runner.Reborn)** | Independently developed continuation of Runner for Flow Launcher, with advanced command shortcuts, argument handling, elevated execution, and multi-monitor application placement. In development. [Upstream](https://github.com/jjw24/Wox.Plugin.Runner). |
+| **[Window Manager](https://github.com/lgg/Flow.Launcher.Plugin.WindowManager)** | Enhanced fork adding on-demand grouped window layouts, multi-monitor positioning, mixed-DPI improvements, and undo support. [Upstream](https://github.com/Jack251970/Flow.Launcher.Plugin.WindowManager). |
 | **[AnyVideo Downloader](https://github.com/lgg/AnyVideo-Downloader-Flow-Plugin)** | Video downloader powered by yt-dlp, with customizable command-line arguments and Unicode filename support. [Upstream](https://github.com/z1nc0r3/AnyVideo-Downloader-Flow-Plugin). |
 
 ## Gists & Articles
