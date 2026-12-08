@@ -297,13 +297,13 @@
 
 <table width="100%">
   <tr>
-    <td colspan="2" width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <p><br><a href="https://github.com/Pabldi08/AirSend"><img src="https://raw.githubusercontent.com/lgg/AirSend/main/src-tauri/icons/icon.png" alt="AirSend icon" width="88" height="88"></a></p>
       <p><strong><a href="https://github.com/Pabldi08/AirSend">AirSend</a></strong></p>
       <p>Windows audio streaming app for HomePod over AirPlay 2, with system audio capture and synchronized speaker playback.</p>
       <br>
     </td>
-    <td colspan="2" width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <p><br><a href="https://github.com/g8row/centuryplay"><img src="assets/profile-icons/centuryplay.svg" alt="CenturyPlay icon" width="88" height="88"></a></p>
       <p><strong><a href="https://github.com/g8row/centuryplay">CenturyPlay</a></strong></p>
       <p>Android app for streaming system audio to AirPlay 1 and AirPlay 2 speakers, with multi-room playback and individual volume controls.</p>
@@ -311,28 +311,32 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" width="50%" align="center" valign="top">
-      <p><br><a href="https://github.com/Jack251970/Flow.Launcher.Plugin.ClipboardPlus"><img src="https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.ClipboardPlus/master/src/Flow.Launcher.Plugin.ClipboardPlus/Images/clipboard.png" alt="Flow Launcher Clipboard+ icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/Jack251970/Flow.Launcher.Plugin.ClipboardPlus">Flow Launcher Clipboard+</a></strong><br><sub><a href="https://github.com/lgg/Flow.Launcher.Plugin.ClipboardPlus">Fork</a></sub></p>
-      <p>Clipboard manager for Flow Launcher with searchable history, previews, and support for text, images, files, and Windows Clipboard History.</p>
-      <br>
-    </td>
-    <td colspan="2" width="50%" align="center" valign="top">
-      <p><br><a href="https://github.com/NblScript/Flow.Launcher.Plugin.LiquidGlass"><img src="https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.LiquidGlass/main/Images/icon.png" alt="Flow Launcher Liquid Glass icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/NblScript/Flow.Launcher.Plugin.LiquidGlass">Flow Launcher Liquid Glass</a></strong></p>
-      <p>Flow Launcher plugin that adds a translucent liquid-glass effect with configurable refraction, blur, and highlights.</p>
-      <br>
-    </td>
-  </tr>
-  <tr>
-    <td width="25%" align="center" valign="top"></td>
-    <td colspan="2" width="50%" align="center" valign="top">
+    <td width="50%" align="center" valign="top">
       <p><br><a href="https://github.com/BartolomeoRusso9/altkeeper"><img src="assets/profile-icons/altkeeper.svg" alt="AltKeeper icon" width="88" height="88"></a></p>
       <p><strong><a href="https://github.com/BartolomeoRusso9/altkeeper">AltKeeper</a></strong></p>
       <p>Self-hostable alternative to AltServer for installing and renewing sideloaded iPhone apps over Wi-Fi.</p>
       <br>
     </td>
-    <td width="25%" align="center" valign="top"></td>
+    <td width="50%" align="center" valign="top">
+      <p><br><a href="https://github.com/Flow-Launcher/Flow.Launcher"><img src="https://raw.githubusercontent.com/Flow-Launcher/Flow.Launcher/dev/Artworks/Logo/logo.svg" alt="Flow Launcher icon" width="88" height="88"></a></p>
+      <p><strong><a href="https://github.com/Flow-Launcher/Flow.Launcher">Flow Launcher</a></strong></p>
+      <p>Fast, open-source app launcher and file search tool for Windows with customizable hotkeys and an extensible community plugin ecosystem.</p>
+      <br>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <p><br><a href="https://github.com/Jack251970/Flow.Launcher.Plugin.ClipboardPlus"><img src="https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.ClipboardPlus/master/src/Flow.Launcher.Plugin.ClipboardPlus/Images/clipboard.png" alt="Flow Launcher Clipboard+ icon" width="88" height="88"></a></p>
+      <p><strong><a href="https://github.com/Jack251970/Flow.Launcher.Plugin.ClipboardPlus">Flow Launcher Clipboard+</a></strong><br><sub><a href="https://github.com/lgg/Flow.Launcher.Plugin.ClipboardPlus">Fork</a></sub></p>
+      <p>Clipboard manager for Flow Launcher with searchable history, previews, and support for text, images, files, and Windows Clipboard History.</p>
+      <br>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <p><br><a href="https://github.com/NblScript/Flow.Launcher.Plugin.LiquidGlass"><img src="https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.LiquidGlass/main/Images/icon.png" alt="Flow Launcher Liquid Glass icon" width="88" height="88"></a></p>
+      <p><strong><a href="https://github.com/NblScript/Flow.Launcher.Plugin.LiquidGlass">Flow Launcher Liquid Glass</a></strong></p>
+      <p>Flow Launcher plugin that adds a translucent liquid-glass effect with configurable refraction, blur, and highlights.</p>
+      <br>
+    </td>
   </tr>
 </table>
 
