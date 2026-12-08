@@ -1,0 +1,36 @@
+# Profile icons
+
+Existing project logos are loaded directly from the relevant public repositories on GitHub. They remain the work of their respective authors. The SVG files in this directory are original thematic illustrations for cards without a dedicated project logo, not official marks.
+
+## Project assets
+
+- [ROLI Revival](https://raw.githubusercontent.com/lgg/roli-revival/master/assets/revival-mark.svg)
+- [Awesome KeePass](https://raw.githubusercontent.com/lgg/awesome-keepass/main/docs/assets/logo.svg)
+- [Awesome AirPlay](https://raw.githubusercontent.com/lgg/awesome-airplay/main/docs/assets/logo.png)
+- [Awesome iOS Sideloading](https://raw.githubusercontent.com/lgg/awesome-ios-sideloading/master/docs/assets/logo.svg)
+- [Awesome VPN](https://raw.githubusercontent.com/lgg/awesome-vpn/master/docs/assets/logo.svg)
+- [Awesome Genealogy](https://raw.githubusercontent.com/lgg/awesome-genealogy/master/docs/assets/logo.svg)
+- [Android Power User Toolkit](https://raw.githubusercontent.com/lgg/android-power-user-toolkit/master/docs/assets/logo.svg)
+- [OpenSill](https://raw.githubusercontent.com/lgg/opensill/master/docs/assets/logo.svg)
+- [Leaf](https://raw.githubusercontent.com/lgg/leaf/main/leaf-icon-192.png)
+- [DesktopZones](https://raw.githubusercontent.com/lgg/DesktopZones/main/Resources/AppIcon.svg)
+- [Music Desktop Widget](https://raw.githubusercontent.com/lgg/music-desktop-widget/master/src-tauri/icons/Square150x150Logo.png)
+- [VPN Client Widget](https://raw.githubusercontent.com/lgg/v2rayn-widget/main/src/tauri/icons/icon.png)
+- [Start Tab](https://raw.githubusercontent.com/lgg/start-tab-chromium/master/icons/icon.128.png)
+- [Blacklist](https://raw.githubusercontent.com/lgg/Blacklist/master/icons/icon.128.png)
+- [Days of Your Life](https://raw.githubusercontent.com/lgg/days-of-your-life/master/assets/icon.svg)
+- [Toolbox](https://raw.githubusercontent.com/lgg/toolbox/master/assets/icon.svg)
+- [Plain Text to Bookmarks](https://raw.githubusercontent.com/lgg/plain-text-to-bookmarks/master/docs/icon.svg)
+- [Motion Race](https://raw.githubusercontent.com/lgg/accelerometer-mobile-race-game/master/assets/icon.svg)
+- [SHASHKI](https://raw.githubusercontent.com/lgg/shashki-game/master/icon-192.png)
+- [HomeRun](https://raw.githubusercontent.com/lgg/homerun/master/apps/desktop/public/icon.png)
+- [GitHub Projects Issue Sync](https://raw.githubusercontent.com/lgg/github-projects-issue-sync/master/docs/assets/logo.svg)
+- [Vim Cheat Sheet](https://raw.githubusercontent.com/lgg/vim-cheat-sheet/master/docs/assets/logo.svg)
+- [GitHub Plugin Manager](https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.GitHubPluginManager/master/docs/assets/logo.svg)
+- [Plugin Runner Reborn](https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.Runner.Reborn/master/Flow.Launcher.Plugin.Runner.Reborn/Images/reborn.svg)
+- [Window Manager](https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.WindowManager/master/src/Flow.Launcher.Plugin.WindowManager/Images/icon.png)
+- [AnyVideo Downloader](https://raw.githubusercontent.com/lgg/AnyVideo-Downloader-Flow-Plugin/main/Images/app.png)
+- [Chronotif](https://raw.githubusercontent.com/lgg/chronotif/main/website/public/favicon.svg)
+- [AirSend](https://raw.githubusercontent.com/lgg/AirSend/main/src-tauri/icons/icon.png)
+- [Flow Launcher Liquid Glass](https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.LiquidGlass/main/Images/icon.png)
+- [Flow Launcher Clipboard+](https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.ClipboardPlus/master/src/Flow.Launcher.Plugin.ClipboardPlus/Images/clipboard.png)
