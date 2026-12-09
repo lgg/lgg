@@ -300,6 +300,29 @@
       <br>
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <p><br><a href="https://github.com/lgg/Updainium"><img src="https://raw.githubusercontent.com/lgg/Updainium/master/src-tauri/icons/128x128.png" alt="Updainium icon" width="88" height="88"></a></p>
+      <p><strong><a href="https://github.com/lgg/Updainium">Updainium</a></strong><br><sub><a href="https://github.com/livrasand/Updainium">Upstream</a></sub></p>
+      <p>Desktop app manager for installing and updating applications directly from their official releases.</p>
+      <br>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <p><br><a href="https://github.com/lgg/Flow.Launcher.Plugin.LiquidGlassPro"><img src="https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.LiquidGlassPro/main/Images/icon.png" alt="Flow Launcher Liquid Glass Pro icon" width="88" height="88"></a></p>
+      <p><strong><a href="https://github.com/lgg/Flow.Launcher.Plugin.LiquidGlassPro">Flow Launcher Liquid Glass Pro</a></strong><br><sub><a href="https://github.com/naman-sharma-dev/Flow.Launcher.Plugin.LiquidGlassPro">Upstream</a></sub></p>
+      <p>GPU-accelerated Liquid Glass effects for Flow Launcher with bezel refraction, chromatic dispersion, frosted blur, and specular highlights.</p>
+      <br>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <p><br><a href="https://github.com/lgg/Flow.Launcher.Plugin.ClipboardPlus"><img src="https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.ClipboardPlus/master/src/Flow.Launcher.Plugin.ClipboardPlus/Images/clipboard.png" alt="Flow Launcher Clipboard+ icon" width="88" height="88"></a></p>
+      <p><strong><a href="https://github.com/lgg/Flow.Launcher.Plugin.ClipboardPlus">Flow Launcher Clipboard+</a></strong><br><sub><a href="https://github.com/Jack251970/Flow.Launcher.Plugin.ClipboardPlus">Upstream</a></sub></p>
+      <p>Clipboard manager for Flow Launcher with searchable history, previews, and support for text, images, files, and Windows Clipboard History.</p>
+      <br>
+    </td>
+    <td width="50%" align="center" valign="top"></td>
+  </tr>
 </table>
 
 <h3 align="center">Recommended Projects</h3>
@@ -321,45 +344,26 @@
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <p><br><a href="https://github.com/livrasand/Updainium"><img src="https://raw.githubusercontent.com/lgg/Updainium/master/src-tauri/icons/128x128.png" alt="Updainium icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/livrasand/Updainium">Updainium</a></strong><br><sub><a href="https://github.com/lgg/Updainium">Fork</a></sub></p>
-      <p>Desktop app manager for installing and updating applications directly from their official releases.</p>
-      <br>
-    </td>
-    <td width="50%" align="center" valign="top">
       <p><br><a href="https://github.com/Flow-Launcher/Flow.Launcher"><img src="https://raw.githubusercontent.com/Flow-Launcher/Flow.Launcher/dev/Artworks/Logo/logo.svg" alt="Flow Launcher icon" width="88" height="88"></a></p>
       <p><strong><a href="https://github.com/Flow-Launcher/Flow.Launcher">Flow Launcher</a></strong></p>
       <p>Fast, open-source app launcher and file search tool for Windows with customizable hotkeys and an extensible community plugin ecosystem.</p>
       <br>
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center" valign="top">
       <p><br><a href="https://github.com/NblScript/Flow.Launcher.Plugin.LiquidGlass"><img src="https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.LiquidGlass/main/Images/icon.png" alt="Flow Launcher Liquid Glass icon" width="88" height="88"></a></p>
       <p><strong><a href="https://github.com/NblScript/Flow.Launcher.Plugin.LiquidGlass">Flow Launcher Liquid Glass</a></strong></p>
       <p>Flow Launcher plugin that adds a translucent liquid-glass effect with configurable refraction, blur, and highlights.</p>
       <br>
     </td>
-    <td width="50%" align="center" valign="top">
-      <p><br><a href="https://github.com/naman-sharma-dev/Flow.Launcher.Plugin.LiquidGlassPro"><img src="https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.LiquidGlassPro/main/Images/icon.png" alt="Flow Launcher Liquid Glass Pro icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/naman-sharma-dev/Flow.Launcher.Plugin.LiquidGlassPro">Flow Launcher Liquid Glass Pro</a></strong><br><sub><a href="https://github.com/lgg/Flow.Launcher.Plugin.LiquidGlassPro">Fork</a></sub></p>
-      <p>GPU-accelerated Liquid Glass effects for Flow Launcher with bezel refraction, chromatic dispersion, frosted blur, and specular highlights.</p>
-      <br>
-    </td>
   </tr>
   <tr>
-    <td width="50%" align="center" valign="top">
-      <p><br><a href="https://github.com/Jack251970/Flow.Launcher.Plugin.ClipboardPlus"><img src="https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.ClipboardPlus/master/src/Flow.Launcher.Plugin.ClipboardPlus/Images/clipboard.png" alt="Flow Launcher Clipboard+ icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/Jack251970/Flow.Launcher.Plugin.ClipboardPlus">Flow Launcher Clipboard+</a></strong><br><sub><a href="https://github.com/lgg/Flow.Launcher.Plugin.ClipboardPlus">Fork</a></sub></p>
-      <p>Clipboard manager for Flow Launcher with searchable history, previews, and support for text, images, files, and Windows Clipboard History.</p>
-      <br>
-    </td>
     <td width="50%" align="center" valign="top">
       <p><br><a href="https://github.com/BartolomeoRusso9/altkeeper"><img src="assets/profile-icons/altkeeper.svg" alt="AltKeeper icon" width="88" height="88"></a></p>
       <p><strong><a href="https://github.com/BartolomeoRusso9/altkeeper">AltKeeper</a></strong></p>
       <p>Self-hostable alternative to AltServer for installing and renewing sideloaded iPhone apps over Wi-Fi.</p>
       <br>
     </td>
+    <td width="50%" align="center" valign="top"></td>
   </tr>
 </table>
 
