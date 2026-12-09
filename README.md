@@ -217,25 +217,34 @@
       <br>
     </td>
     <td width="50%" align="center" valign="top">
+      <p><br><a href="https://github.com/lgg/Flow.Launcher.Plugin.Updainium"><img src="https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.Updainium/master/src/Plugin/Images/icon.png" alt="Flow Launcher Updainium icon" width="88" height="88"></a></p>
+      <p><strong><a href="https://github.com/lgg/Flow.Launcher.Plugin.Updainium">Flow Launcher Updainium</a></strong></p>
+      <p>Manage, install, track, and update desktop applications via Updainium directly from Flow Launcher.</p>
+      <br>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
       <p><br><a href="https://github.com/lgg/Flow.Launcher.Plugin.Runner.Reborn"><img src="https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.Runner.Reborn/master/Flow.Launcher.Plugin.Runner.Reborn/Images/reborn.svg" alt="Plugin Runner Reborn icon" width="88" height="88"></a></p>
       <p><strong><a href="https://github.com/lgg/Flow.Launcher.Plugin.Runner.Reborn">Plugin Runner Reborn</a></strong></p>
       <p>Independently developed continuation of Runner for Flow Launcher, with advanced command shortcuts, argument handling, elevated execution, and multi-monitor application placement.</p>
       <br>
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center" valign="top">
       <p><br><a href="https://github.com/lgg/Flow.Launcher.Plugin.WindowManager"><img src="https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.WindowManager/master/src/Flow.Launcher.Plugin.WindowManager/Images/icon.png" alt="Window Manager icon" width="88" height="88"></a></p>
       <p><strong><a href="https://github.com/lgg/Flow.Launcher.Plugin.WindowManager">Window Manager</a></strong><br><sub><a href="https://github.com/Jack251970/Flow.Launcher.Plugin.WindowManager">Upstream</a></sub></p>
       <p>Enhanced fork adding on-demand grouped window layouts, multi-monitor positioning, mixed-DPI improvements, and undo support.</p>
       <br>
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center" valign="top">
       <p><br><a href="https://github.com/lgg/AnyVideo-Downloader-Flow-Plugin"><img src="https://raw.githubusercontent.com/lgg/AnyVideo-Downloader-Flow-Plugin/main/Images/app.png" alt="AnyVideo Downloader icon" width="88" height="88"></a></p>
       <p><strong><a href="https://github.com/lgg/AnyVideo-Downloader-Flow-Plugin">AnyVideo Downloader</a></strong><br><sub><a href="https://github.com/z1nc0r3/AnyVideo-Downloader-Flow-Plugin">Upstream</a></sub></p>
       <p>Video downloader powered by yt-dlp, with customizable command-line arguments and Unicode filename support.</p>
       <br>
     </td>
+    <td width="50%" align="center" valign="top"></td>
   </tr>
 </table>
 
@@ -312,9 +321,9 @@
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <p><br><a href="https://github.com/BartolomeoRusso9/altkeeper"><img src="assets/profile-icons/altkeeper.svg" alt="AltKeeper icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/BartolomeoRusso9/altkeeper">AltKeeper</a></strong></p>
-      <p>Self-hostable alternative to AltServer for installing and renewing sideloaded iPhone apps over Wi-Fi.</p>
+      <p><br><a href="https://github.com/livrasand/Updainium"><img src="https://raw.githubusercontent.com/lgg/Updainium/master/src-tauri/icons/128x128.png" alt="Updainium icon" width="88" height="88"></a></p>
+      <p><strong><a href="https://github.com/livrasand/Updainium">Updainium</a></strong><br><sub><a href="https://github.com/lgg/Updainium">Fork</a></sub></p>
+      <p>Desktop app manager for installing and updating applications directly from their official releases.</p>
       <br>
     </td>
     <td width="50%" align="center" valign="top">
@@ -326,15 +335,29 @@
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
+      <p><br><a href="https://github.com/NblScript/Flow.Launcher.Plugin.LiquidGlass"><img src="https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.LiquidGlass/main/Images/icon.png" alt="Flow Launcher Liquid Glass icon" width="88" height="88"></a></p>
+      <p><strong><a href="https://github.com/NblScript/Flow.Launcher.Plugin.LiquidGlass">Flow Launcher Liquid Glass</a></strong></p>
+      <p>Flow Launcher plugin that adds a translucent liquid-glass effect with configurable refraction, blur, and highlights.</p>
+      <br>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <p><br><a href="https://github.com/naman-sharma-dev/Flow.Launcher.Plugin.LiquidGlassPro"><img src="https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.LiquidGlassPro/main/Images/icon.png" alt="Flow Launcher Liquid Glass Pro icon" width="88" height="88"></a></p>
+      <p><strong><a href="https://github.com/naman-sharma-dev/Flow.Launcher.Plugin.LiquidGlassPro">Flow Launcher Liquid Glass Pro</a></strong><br><sub><a href="https://github.com/lgg/Flow.Launcher.Plugin.LiquidGlassPro">Fork</a></sub></p>
+      <p>GPU-accelerated Liquid Glass effects for Flow Launcher with bezel refraction, chromatic dispersion, frosted blur, and specular highlights.</p>
+      <br>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
       <p><br><a href="https://github.com/Jack251970/Flow.Launcher.Plugin.ClipboardPlus"><img src="https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.ClipboardPlus/master/src/Flow.Launcher.Plugin.ClipboardPlus/Images/clipboard.png" alt="Flow Launcher Clipboard+ icon" width="88" height="88"></a></p>
       <p><strong><a href="https://github.com/Jack251970/Flow.Launcher.Plugin.ClipboardPlus">Flow Launcher Clipboard+</a></strong><br><sub><a href="https://github.com/lgg/Flow.Launcher.Plugin.ClipboardPlus">Fork</a></sub></p>
       <p>Clipboard manager for Flow Launcher with searchable history, previews, and support for text, images, files, and Windows Clipboard History.</p>
       <br>
     </td>
     <td width="50%" align="center" valign="top">
-      <p><br><a href="https://github.com/NblScript/Flow.Launcher.Plugin.LiquidGlass"><img src="https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.LiquidGlass/main/Images/icon.png" alt="Flow Launcher Liquid Glass icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/NblScript/Flow.Launcher.Plugin.LiquidGlass">Flow Launcher Liquid Glass</a></strong></p>
-      <p>Flow Launcher plugin that adds a translucent liquid-glass effect with configurable refraction, blur, and highlights.</p>
+      <p><br><a href="https://github.com/BartolomeoRusso9/altkeeper"><img src="assets/profile-icons/altkeeper.svg" alt="AltKeeper icon" width="88" height="88"></a></p>
+      <p><strong><a href="https://github.com/BartolomeoRusso9/altkeeper">AltKeeper</a></strong></p>
+      <p>Self-hostable alternative to AltServer for installing and renewing sideloaded iPhone apps over Wi-Fi.</p>
       <br>
     </td>
   </tr>
