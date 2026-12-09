@@ -302,23 +302,23 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center" valign="top">
+      <p><br><a href="https://github.com/lgg/Updainium"><img src="https://raw.githubusercontent.com/lgg/Updainium/master/src-tauri/icons/128x128.png" alt="Updainium icon" width="88" height="88"></a></p>
+      <p><strong><a href="https://github.com/lgg/Updainium">Updainium</a></strong><br><sub><a href="https://github.com/livrasand/Updainium">Upstream</a></sub></p>
+      <p>Desktop app manager for installing and updating applications directly from their official releases.</p>
+      <br>
+    </td>
+    <td width="50%" align="center" valign="top">
       <p><br><a href="https://github.com/lgg/chronotif"><img src="https://raw.githubusercontent.com/lgg/chronotif/main/website/public/favicon.svg" alt="Chronotif icon" width="88" height="88"></a></p>
       <p><strong><a href="https://github.com/lgg/chronotif">Chronotif</a></strong><br><sub><a href="https://github.com/nagarete/chronotif">Upstream</a></sub></p>
       <p>iOS-inspired Android notification panel and optional lock screen that separates new and previously viewed notifications without clearing them. Privacy-first fork with telemetry and automatic update installation disabled by default.</p>
       <br>
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center" valign="top">
       <p><br><a href="https://github.com/lgg/liquid-glass-music-player/tree/patch-1"><img src="assets/profile-icons/glass-player.svg" alt="Liquid Glass Music Player icon" width="88" height="88"></a></p>
       <p><strong><a href="https://github.com/lgg/liquid-glass-music-player/tree/patch-1">Liquid Glass Music Player</a></strong><br><sub><a href="https://github.com/chyinan/liquid-glass-music-player">Upstream</a></sub></p>
       <p>Web-based music player with album-art-driven glass effects and local media playback; fork fixes the missing dependency required for startup.</p>
-      <br>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <p><br><a href="https://github.com/lgg/Updainium"><img src="https://raw.githubusercontent.com/lgg/Updainium/master/src-tauri/icons/128x128.png" alt="Updainium icon" width="88" height="88"></a></p>
-      <p><strong><a href="https://github.com/lgg/Updainium">Updainium</a></strong><br><sub><a href="https://github.com/livrasand/Updainium">Upstream</a></sub></p>
-      <p>Desktop app manager for installing and updating applications directly from their official releases.</p>
       <br>
     </td>
     <td width="50%" align="center" valign="top"></td>
