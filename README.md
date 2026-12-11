@@ -1,6 +1,7 @@
 <h1 align="center">My Projects & Contributions</h1>
 
 <p align="center">
+  <a href="https://lgg.github.io/lgg/"><img alt="Explore Projects &amp; Quick Install" src="https://img.shields.io/badge/Explore%20Projects-242424?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white"></a>
   <a href="https://t.me/f_contact_bot"><img alt="Contact via Telegram" src="https://img.shields.io/badge/Contact%20via%20Telegram-229ED9?style=for-the-badge&amp;logo=telegram&amp;logoColor=white"></a>
 </p>
 
