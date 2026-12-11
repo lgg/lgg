@@ -170,7 +170,21 @@
         }
       ],
       "descriptionRu": "Минималистичный редактор Markdown.",
-      "screenshots": []
+      "screenshots": [],
+      "notes": {
+        "Windows": [
+          "Extract the portable ZIP or run the setup EXE. WebView2 Runtime required.",
+          "Распакуйте portable ZIP или запустите Setup EXE. Требуется WebView2 Runtime."
+        ],
+        "Linux": [
+          "Install the DEB or run the AppImage. A compatible WebKitGTK runtime is required.",
+          "Установите DEB или запустите AppImage. Требуется совместимая версия WebKitGTK."
+        ],
+        "macOS": [
+          "Select the published DMG or app archive, if available. Builds may be unsigned prereleases.",
+          "Выберите опубликованный DMG или архив приложения, если доступен. Возможны неподписанные предварительные сборки."
+        ]
+      }
     },
     {
       "slug": "opensill",
@@ -183,13 +197,17 @@
       "icon": "https://raw.githubusercontent.com/lgg/opensill/master/docs/assets/logo.svg",
       "type": "desktop",
       "os": [
-        "Windows",
-        "macOS",
-        "Linux"
+        "Windows"
       ],
       "links": [],
       "descriptionRu": "Контекстная панель рабочего стола.",
-      "screenshots": []
+      "screenshots": [],
+      "notes": {
+        "Windows": [
+          "Windows 10 x64 portable preview. WebView2 Runtime required. Windows 11 validation and macOS/Linux are planned.",
+          "Предварительная portable-сборка для Windows 10 x64. Требуется WebView2 Runtime. Windows 11, macOS и Linux пока в планах."
+        ]
+      }
     },
     {
       "slug": "desktopzones",
@@ -646,7 +664,10 @@
         }
       ],
       "descriptionRu": "Менеджер установки и обновлений приложений.",
-      "screenshots": []
+      "screenshots": [
+        "https://raw.githubusercontent.com/lgg/Updainium/master/static/2.png",
+        "https://raw.githubusercontent.com/lgg/Updainium/master/static/3.png"
+      ]
     },
     {
       "slug": "chronotif",
@@ -657,16 +678,24 @@
       "url": "https://github.com/lgg/chronotif",
       "repo": "lgg/chronotif",
       "icon": "https://raw.githubusercontent.com/lgg/chronotif/main/website/public/favicon.svg",
-      "type": "resource",
-      "os": [],
+      "type": "mobile",
+      "os": [
+        "Android"
+      ],
       "links": [
         {
           "url": "https://github.com/nagarete/chronotif",
           "label": "Upstream"
         }
       ],
-      "descriptionRu": "Утилита быстрого отображения информации.",
-      "screenshots": []
+      "descriptionRu": "Уведомления Android в удобной панели.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/lgg/chronotif/main/website/public/screens/panel-480.webp",
+        "https://raw.githubusercontent.com/lgg/chronotif/main/website/public/screens/lock-chat-480.webp",
+        "https://raw.githubusercontent.com/lgg/chronotif/main/website/public/screens/arrive-480.webp",
+        "https://raw.githubusercontent.com/lgg/chronotif/main/website/public/screens/check-480.webp",
+        "https://raw.githubusercontent.com/lgg/chronotif/main/website/public/screens/panel-earlier-480.webp"
+      ]
     },
     {
       "slug": "liquid-glass-music-player",
@@ -697,8 +726,10 @@
       "url": "https://github.com/Pabldi08/AirSend",
       "repo": "Pabldi08/AirSend",
       "icon": "https://raw.githubusercontent.com/lgg/AirSend/main/src-tauri/icons/icon.png",
-      "type": "resource",
-      "os": [],
+      "type": "desktop",
+      "os": [
+        "Windows"
+      ],
       "links": [],
       "descriptionRu": "Передача файлов между устройствами.",
       "screenshots": []
@@ -712,11 +743,17 @@
       "url": "https://github.com/g8row/centuryplay",
       "repo": "g8row/centuryplay",
       "icon": "https://raw.githubusercontent.com/lgg/lgg/master/assets/profile-icons/centuryplay.svg",
-      "type": "resource",
-      "os": [],
+      "type": "mobile",
+      "os": [
+        "Android"
+      ],
       "links": [],
-      "descriptionRu": "Музыкальный плеер.",
-      "screenshots": []
+      "descriptionRu": "Трансляция аудио Android на колонки AirPlay.",
+      "screenshots": [
+        "https://raw.githubusercontent.com/g8row/centuryplay/master/images/main.png",
+        "https://raw.githubusercontent.com/g8row/centuryplay/master/images/streaming.png",
+        "https://raw.githubusercontent.com/g8row/centuryplay/master/images/settings.png"
+      ]
     },
     {
       "slug": "flow-launcher",
@@ -727,8 +764,10 @@
       "url": "https://github.com/Flow-Launcher/Flow.Launcher",
       "repo": "Flow-Launcher/Flow.Launcher",
       "icon": "https://raw.githubusercontent.com/Flow-Launcher/Flow.Launcher/dev/Artworks/Logo/logo.svg",
-      "type": "resource",
-      "os": [],
+      "type": "desktop",
+      "os": [
+        "Windows"
+      ],
       "links": [],
       "descriptionRu": "Расширяемый лаунчер для Windows.",
       "screenshots": []
@@ -742,8 +781,10 @@
       "url": "https://github.com/NblScript/Flow.Launcher.Plugin.LiquidGlass",
       "repo": "NblScript/Flow.Launcher.Plugin.LiquidGlass",
       "icon": "https://raw.githubusercontent.com/lgg/Flow.Launcher.Plugin.LiquidGlass/main/Images/icon.png",
-      "type": "resource",
-      "os": [],
+      "type": "flow",
+      "os": [
+        "Windows"
+      ],
       "links": [],
       "descriptionRu": "Эффекты Liquid Glass для Flow Launcher.",
       "screenshots": []
@@ -757,10 +798,14 @@
       "url": "https://github.com/BartolomeoRusso9/altkeeper",
       "repo": "BartolomeoRusso9/altkeeper",
       "icon": "https://raw.githubusercontent.com/lgg/lgg/master/assets/profile-icons/altkeeper.svg",
-      "type": "resource",
-      "os": [],
+      "type": "desktop",
+      "os": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
       "links": [],
-      "descriptionRu": "Инструмент управления AltStore.",
+      "descriptionRu": "Сервер и CLI для обновления подписи приложений AltStore.",
       "screenshots": []
     },
     {
@@ -784,7 +829,17 @@
         }
       ],
       "descriptionRu": "Субтитры YouTube, история и резервные провайдеры.",
-      "screenshots": []
+      "screenshots": [],
+      "notes": {
+        "iOS": [
+          "iOS 16+ preview; personal signing and periodic refresh required.",
+          "iOS 16+ Preview; требуется личная подпись и её периодическое обновление."
+        ],
+        "Android": [
+          "Android 10+. Stable Android build.",
+          "Android 10+. Стабильная Android-сборка."
+        ]
+      }
     },
     {
       "slug": "desk-impulse",
@@ -798,10 +853,16 @@
       "description": "Keyboard shortcuts, window management and text snippets.",
       "url": "https://github.com/lgg/desk-impulse",
       "repo": "lgg/desk-impulse",
-      "icon": "https://raw.githubusercontent.com/lgg/desk-impulse/master/docs/assets/logo.svg",
+      "icon": "https://raw.githubusercontent.com/lgg/desk-impulse/master/assets/logo.svg",
       "links": [],
       "descriptionRu": "Горячие клавиши, окна и текстовые сниппеты.",
-      "screenshots": []
+      "screenshots": [],
+      "notes": {
+        "Windows": [
+          "Extract the entire Windows x64 portable ZIP and run DeskImpulse.exe. No installation required.",
+          "Распакуйте весь Windows x64 Portable ZIP и запустите DeskImpulse.exe. Установка не нужна."
+        ]
+      }
     },
     {
       "slug": "flow-launcher-plugin-youtubetranscript",
